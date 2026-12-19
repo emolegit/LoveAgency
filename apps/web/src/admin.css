@@ -1,0 +1,190 @@
+.adm {
+  background: #100f10;
+  color: #fff7f4;
+  min-height: 100dvh;
+  font:
+    400 1rem/1.45 "Inter Variable",
+    Inter,
+    sans-serif;
+  padding: calc(
+      12px + var(--tg-safe-area-inset-top, env(safe-area-inset-top)) +
+        var(--tg-content-safe-area-inset-top, 0px)
+    )
+    14px max(16px, env(safe-area-inset-bottom));
+  overflow-wrap: anywhere;
+}
+.adm * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.adm main {
+  max-width: 680px;
+  margin: auto;
+}
+.adm header,
+.adm nav,
+.adm button,
+.adm-photo,
+.adm footer,
+.adm .adm-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.adm header {
+  margin: 12px 0;
+}
+.adm header h2,
+.adm-row span {
+  flex: 1;
+}
+.adm h1,
+.adm h2 {
+  font:
+    600 clamp(1.7rem, 6vw, 2.4rem)/1.15 "Cormorant Garamond",
+    Georgia,
+    serif;
+  margin: 0;
+}
+.adm button,
+.adm input,
+.adm textarea,
+.adm select {
+  min-height: 46px;
+  color: inherit;
+  background: #211e20;
+  border: 1px solid #ffffff25;
+  border-radius: 12px;
+  padding: 10px;
+  font: inherit;
+}
+.adm button {
+  min-width: 46px;
+  cursor: pointer;
+  justify-content: center;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+.adm svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+.adm .accent {
+  background: #a32545;
+  color: white;
+}
+.adm button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+.adm :focus-visible {
+  outline: 2px solid #ffbdce;
+  outline-offset: 2px;
+}
+.adm button:active {
+  filter: brightness(0.8);
+}
+.adm dl,
+.adm-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.adm dl div {
+  background: #211c1f;
+  border-radius: 14px;
+  padding: 12px;
+}
+.adm dt,
+.adm small,
+.adm p {
+  font-size: 0.875rem;
+  color: #cfc4c7;
+}
+.adm small {
+  display: block;
+}
+.adm dd {
+  margin: 2px 0 0;
+  font-size: 1.55rem;
+}
+.adm .adm-row {
+  width: 100%;
+  margin-top: 10px;
+  text-align: left;
+  gap: 12px;
+}
+.adm .adm-row small {
+  margin-top: 4px;
+}
+.adm img {
+  width: 56px;
+  height: 72px;
+  border-radius: 7px;
+  object-fit: cover;
+}
+.adm nav {
+  margin: 16px 0;
+  justify-content: center;
+}
+.adm fieldset,
+.adm label {
+  display: grid;
+  gap: 16px;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.adm label {
+  gap: 6px;
+  color: #eddee1;
+  font-size: 0.93rem;
+}
+.adm input,
+.adm select,
+.adm textarea {
+  width: 100%;
+  font-size: 1rem;
+  color: #fff;
+}
+.adm input[type="checkbox"] {
+  width: 22px;
+  flex-shrink: 0;
+  accent-color: #a32545;
+}
+.adm-photo img {
+  margin-right: auto;
+}
+.adm .danger,
+.adm [role="alert"] {
+  color: #ffacbe;
+}
+.adm .danger {
+  margin: 24px auto;
+}
+.adm footer {
+  position: sticky;
+  bottom: 0;
+  padding: 12px 2px
+    calc(
+      12px + var(--tg-safe-area-inset-bottom, env(safe-area-inset-bottom)) +
+        var(--tg-content-safe-area-inset-bottom, 0px)
+    );
+  border-top: 1px solid #ffffff20;
+  background: #100f10;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.adm footer button {
+  flex: 1;
+}
+.adm footer small {
+  width: 100%;
+}
+@media (min-width: 620px) {
+  .adm dl {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

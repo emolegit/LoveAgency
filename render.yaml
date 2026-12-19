@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: loveagency-test
+    runtime: docker
+    plan: free
+    region: frankfurt
+    autoDeployTrigger: "off"
+    healthCheckPath: /
+    envVars:
+      - key: APP_URL
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: WEBHOOK_SECRET
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: MAIN_ADMIN_ID
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: PUBLICATION_ENABLED
+        value: "false"
