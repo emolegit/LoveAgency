@@ -35,7 +35,7 @@ test("Каталог, галерея, черновик Telegram", async ({ page 
   await page.screenshot({ path: ".local/profile.png" });
   await page.getByText("Заказать").click();
   const dest = new URL(await page.title());
-  expect(dest.pathname).toBe("/angelsmertiiii");
+  expect(dest.pathname).toBe("/demo_contact");
   expect(dest.searchParams.get("text")).toContain("№1042, Мира");
   await page.getByLabel("Назад").click();
   await expect(page.getByRole("article")).toHaveCount(4);

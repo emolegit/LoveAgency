@@ -42,6 +42,7 @@ it("Числовой ID, повторное использование, смен
   onTestFinished(() => {
     vi.unstubAllEnvs();
   });
+  vi.stubEnv("CONTACT_USERNAME", "demo_contact");
   const app = await buildApp();
   onTestFinished(async () => {
     await app.close();

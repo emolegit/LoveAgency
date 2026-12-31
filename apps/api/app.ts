@@ -33,7 +33,7 @@ export async function buildApp({
   const username = z
     .string()
     .regex(/^[a-zA-Z0-9_]{5,32}$/)
-    .parse(process.env.CONTACT_USERNAME ?? "angelsmertiiii");
+    .parse(demo ? "demo_contact" : process.env.CONTACT_USERNAME);
   const app = Fastify({
     logger: { level: "warn", base: undefined },
     bodyLimit: 32768,
